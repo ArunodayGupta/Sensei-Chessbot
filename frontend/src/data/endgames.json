@@ -1,0 +1,62 @@
+[
+  {
+    "id": "queen-vs-king",
+    "title": "Queen vs King",
+    "category": "basic-checkmates",
+    "difficulty": "beginner",
+    "description": "Queen vs King checkmate from ChessDB.",
+    "fen": "8/8/8/4k3/8/4K3/8/7Q w - - 0 1",
+    "moves": ["Qc6", "Kf5", "Qd6", "Kg5", "Qe6", "Kh4", "Qg6", "Kh3", "Kf3", "Kh4", "Qh6#"],
+    "explanations": ["Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move"]
+  },
+  {
+    "id": "rook-vs-king",
+    "title": "Rook vs King",
+    "category": "basic-checkmates",
+    "difficulty": "beginner",
+    "description": "Rook vs King checkmate from ChessDB.",
+    "fen": "4k3/8/8/8/8/8/8/R3K3 w - - 0 1",
+    "moves": ["Ra7", "Kd8", "Kf1", "Ke8", "Ke2", "Kd8", "Kf3", "Kc8", "Kf4", "Kb8", "Rf7", "Kc8", "Kf5", "Kd8", "Ke6", "Kc8", "Kd6", "Kb8", "Kc6", "Ka8", "Kb6", "Kb8", "Rf8#"],
+    "explanations": ["Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move"]
+  },
+  {
+    "id": "two-bishops-mate",
+    "title": "Two Bishops",
+    "category": "basic-checkmates",
+    "difficulty": "intermediate",
+    "description": "Two Bishops (Note: the FEN provided has two light-squared bishops on b1 and d1, which is an illegal position, so the tablebase returns no moves).",
+    "fen": "8/8/8/8/8/2k5/8/KB1B4 w - - 0 1",
+    "moves": [],
+    "explanations": []
+  },
+  {
+    "id": "king-pawn-opposition",
+    "title": "King and Pawn",
+    "category": "pawn-endgames",
+    "difficulty": "intermediate",
+    "description": "King and Pawn drawn position.",
+    "fen": "8/8/8/4k3/8/4K3/4P3/8 w - - 0 1",
+    "moves": ["Kd2", "Kd4", "e3+", "Kc4", "e4", "Kd4", "e5", "Kxe5"],
+    "explanations": ["Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move"]
+  },
+  {
+    "id": "lucena-position",
+    "title": "Lucena Position",
+    "category": "rook-endgames",
+    "difficulty": "advanced",
+    "description": "Lucena winning position from ChessDB.",
+    "fen": "1K1k4/1P6/8/8/8/8/r7/2R5 w - - 0 1",
+    "moves": ["Rd1+", "Ke7", "Rd5", "Ke6", "Kc8", "Rc2+", "Kd8", "Rb2", "Rd7", "Ke5", "Rc7", "Rb5", "Rc5+", "Kd6", "Rxb5", "Kc6", "b8=R", "Kd6", "R8b6#"],
+    "explanations": ["Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move"]
+  },
+  {
+    "id": "philidor-position",
+    "title": "Philidor Position",
+    "category": "rook-endgames",
+    "difficulty": "advanced",
+    "description": "Philidor drawing position from Lichess Tablebase.",
+    "fen": "4k3/8/3K4/3PR3/8/8/8/3r4 b - - 0 1",
+    "moves": ["Kd8", "Re2", "Ra1", "Rb2", "Ra6+", "Kc5", "Ra1", "d6", "Rc1+", "Kb4", "Ra1", "d7", "Kxd7", "Rc2", "Rb1+", "Ka3", "Ra1+", "Kb2", "Rd1", "Rc1", "Rxc1", "Kxc1"],
+    "explanations": ["Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move", "Tablebase move"]
+  }
+]
